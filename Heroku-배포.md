@@ -1,0 +1,1 @@
+https://intrepidgeeks.com/tutorial/deploy-heroku-from-git-repository-subfolder
