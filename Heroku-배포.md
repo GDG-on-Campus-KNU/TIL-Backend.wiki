@@ -17,5 +17,5 @@ web: java -jar -Dspring.profiles.active=prod build/libs/til.jar
 Heroku에서는 Procfile을 통해 서버를 배포할 때 실행할 명령을 정해줄 수 있다. `-Dspring.profiles.active=prod` 옵션을 주어서 prod 프로필을 적용했다.
 
 ## 참조
-[git repository 하위폴더에서 heroku 배포하기](https://intrepidgeeks.com/tutorial/deploy-heroku-from-git-repository-subfolder)
+[git repository 하위폴더에서 heroku 배포하기](https://intrepidgeeks.com/tutorial/deploy-heroku-from-git-repository-subfolder)  
 <https://wonit.tistory.com/501>
