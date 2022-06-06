@@ -22,6 +22,13 @@ web: java -jar -Dspring.profiles.active=prod build/libs/til.jar
 Heroku에서는 Procfile을 통해 서버를 배포할 때, 실행할 명령을 정해줄 수 있다.  
 여기서도 Profile을 prod로 설정해주어 불필요한 디버그 코드를 제거할 수 있다.
 
+## system.properties
+``` text
+# system.properties
+java.runtime.version=11
+```
+Heroku에서 기본적으로 빌드할 때 사용하는 자바는 1.8 버전이다. 그래서 OpenJDK를 사용한 11버전을 사용할 경우, `system.properties`에 자바 버전을 명시해주어야 한다.
+
 ## 참조
 [git repository 하위폴더에서 heroku 배포하기](https://intrepidgeeks.com/tutorial/deploy-heroku-from-git-repository-subfolder)  
 <https://wonit.tistory.com/501>
